@@ -2,7 +2,6 @@
 
 **IgusaBmsonStudio**（以下 IBS）は、[bmson](https://bmson-spec.readthedocs.io/)（BMS の譜面形式の 1 つ）を作るための Windows 用ツールです。
 DAW で書き出したフレーズの音声（ステム）を **音切り** して、切ったスライスを鍵盤に **割り当て** て譜面にします。
-THE BMS OF FIGHTERS 22 への参加作品づくりのために作りました。
 
 ![メイン画面](images/main_arranger.png)
 
