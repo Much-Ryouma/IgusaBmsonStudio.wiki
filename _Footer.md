@@ -1,0 +1,1 @@
+IgusaBmsonStudio — [GitHub](https://github.com/Much-Ryouma/IgusaBmsonStudio) ・ [Releases](https://github.com/Much-Ryouma/IgusaBmsonStudio/releases) ・ [Issues](https://github.com/Much-Ryouma/IgusaBmsonStudio/issues)
